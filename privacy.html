@@ -25,10 +25,10 @@
 
     <main id="main">
       <section class="hero">
-        <span class="badge">Son Güncelleme / Last Updated: 8 Aralık 2026</span>
+        <span class="badge">Son Güncelleme / Last Updated: 15 Aralık 2026 / December 15, 2026</span>
         <h1>Gizlilik Politikası / Privacy Policy</h1>
         <p class="lead">
-          Mivno, gizlilik odaklı yerel hafıza mimarisiyle tasarlanmıştır. Verileriniz reklam veya uygulamalar arası takip amacıyla kullanılmaz.
+          Mivno, gizlilik odaklı yerel hafıza mimarisiyle tasarlanmıştır. Verileriniz reklam veya uygulamalar arası takip amacıyla kullanılmaz; üçüncü taraf yapay zekâ işleme için açık izniniz istenir.
         </p>
         <div class="lang-jump">
           <a href="#tr">Türkçe Metin</a>
@@ -39,27 +39,30 @@
       <article id="tr" class="card" lang="tr">
         <h2>1. Türkçe Gizlilik Politikası</h2>
         <p>
-          Bu Gizlilik Politikası, Mustafa Sadıkoğlu tarafından geliştirilen <strong>Mivno</strong> (iOS, watchOS, Android ve Wear OS) uygulamasını kullandığınızda verilerinizin nasıl işlendiğini açıklar.
+          Bu Gizlilik Politikası, Mustafa Sadıkoğlu tarafından geliştirilen <strong>Mivno</strong> (iOS, watchOS, Android ve Wear OS) uygulamasını kullandığınızda hangi verilerin toplandığını, nasıl toplandığını, tüm kullanım amaçlarını ve verilerin paylaşıldığı üçüncü tarafları açıklar.
         </p>
 
-        <h3>1.1 Toplanan ve İşlenen Veriler</h3>
+        <h3>1.1 Toplanan Veriler, Nasıl Toplandığı ve Kullanım Amaçları</h3>
         <ul>
-          <li><strong>Cihaz İçi Yerel Kayıtlar:</strong> Oluşturduğunuz notlar, görevler, alışveriş listeleri, takvim hatırlatmaları ve harcama/gelir kayıtları cihazınızdaki yerel veritabanında saklanır.</li>
-          <li><strong>Ses Tanıma:</strong> Konuşmalarınız işletim sisteminin konuşma tanıma servisi (Apple <code>SFSpeechRecognizer</code> / Android <code>SpeechRecognizer</code>) aracılığıyla metne dönüştürülür.</li>
-          <li><strong>Kullanıcı İçeriği (Yapay Zekâ İşleme):</strong> Kaydettiğiniz metinler ve hafızanıza sorduğunuz sorular, akıllı kategorizasyon ve özet yanıt üretmek amacıyla güvenli Mivno Proxy sunucusu üzerinden Google Gemini API'ye iletilir. Bu veriler yalnızca isteğinizi yerine getirmek için işlenir; reklam hedefleme amacıyla kullanılmaz.</li>
-          <li><strong>Cihaz Tanımlayıcısı:</strong> Günlük ücretsiz kullanım kotasını yönetmek ve abonelik durumunu doğrulamak için uygulamanıza özgü anonim bir cihaz kimliği (ör. Apple <code>identifierForVendor</code> tabanlı <code>ios-...</code> kimliği) kullanılır.</li>
-          <li><strong>Satın Alma Geçmişi:</strong> <strong>Mivno Pro</strong> abonelikleri Apple App Store / Google Play ve RevenueCat altyapısı üzerinden yönetilir; ödeme kartı bilgileriniz Mivno sunucularında saklanmaz.</li>
+          <li><strong>Cihaz İçi Yerel Kayıtlar:</strong> Sesle veya klavyeyle oluşturduğunuz notlar, görevler, alışveriş listeleri, takvim hatırlatmaları ve harcama/gelir kayıtları cihazınızdaki yerel SQLite veritabanında saklanır.</li>
+          <li><strong>Ses Tanıma:</strong> Konuşmalarınız işletim sisteminin konuşma tanıma servisi (Apple <code>SFSpeechRecognizer</code> / Android <code>SpeechRecognizer</code>) aracılığıyla metne dönüştürülür. Ham ses kayıtlarınız Mivno sunucularına veya Google Gemini API'ye gönderilmez.</li>
+          <li><strong>Kullanıcı İçeriği (Üçüncü Taraf Yapay Zekâ İşleme — Google Gemini API):</strong> Uygulama içinde açık izninizi verdikten sonra, yazıya dökülen sesli ifadeniz veya yazdığınız metin, bağlam için en fazla 15 son/eşleşen yerel kaydınız ve mevcut tarih/saat ile saat diliminiz güvenli ve şifreli Mivno Proxy sunucusu üzerinden üçüncü taraf yapay zekâ sağlayıcısı <strong>Google LLC (Google Gemini API)</strong> servisine iletilir. Bu veriler yalnızca kaydınızı kategorize etmek, yapılandırmak ve hafızanıza sorduğunuz soruları yanıtlamak için kullanılır; reklam hedefleme, profil oluşturma veya takip amacıyla kullanılmaz.</li>
+          <li><strong>Açık İzin ve Kontrol:</strong> Mivno, ilk kullanımda ve izin verilmeden önce herhangi bir metin veya sesli girdi gönderildiğinde verilerin ne olduğunu ve Google Gemini API'ye iletileceğini açıklayan açık bir onay ekranı sunar. Onayınız olmadan hiçbir kullanıcı içeriği üçüncü taraf yapay zekâ servisine gönderilmez. Bu izni dilediğiniz zaman uygulama içindeki <em>Hafıza Akışı → Menü → Yapay Zekâ ve Gizlilik</em> bölümünden geri çekebilirsiniz.</li>
+          <li><strong>Cihaz Tanımlayıcısı:</strong> Günlük ücretsiz kullanım kotasını yönetmek ve abonelik durumunu doğrulamak için uygulamanıza özgü anonim bir cihaz kimliği (ör. Apple <code>identifierForVendor</code> tabanlı <code>ios-...</code> kimliği) API isteği başlıklarında kullanılır.</li>
+          <li><strong>Satın Alma Geçmişi:</strong> <strong>Mivno Pro</strong> abonelikleri Apple App Store / Google Play ve <strong>RevenueCat, Inc.</strong> altyapısı üzerinden yönetilir ve yalnızca abonelik hakkınızı doğrulamak için kullanılır; ödeme kartı bilgileriniz Mivno tarafından alınmaz veya saklanmaz.</li>
+          <li><strong>Konum Bilgisi (İsteğe Bağlı Kayıtlı Yerler):</strong> Uygulama içinde konum tabanlı hatırlatma için kendiniz bir yer kaydetmeyi seçtiğinizde cihaz konumu yalnızca anlık koordinatı yerel veritabanınıza kaydetmek ve cihaz içi coğrafi çit (geofence) bildirimi tetiklemek için kullanılır; konum veriniz hiçbir sunucuya veya üçüncü tarafa gönderilmez.</li>
         </ul>
 
-        <h3>1.2 Takip ve Üçüncü Taraf Paylaşımı</h3>
+        <h3>1.2 Üçüncü Taraf Paylaşımı ve Eşdeğer Koruma Taahhüdü</h3>
         <ul>
-          <li>Mivno reklam ağı içermez ve uygulamalar/siteler arası kullanıcı takibi (<strong>Tracking</strong>) yapmaz.</li>
-          <li>Verileriniz kimliğinizle (ad, e-posta vb.) eşleştirilmez (<em>Not Linked to You</em>) ve üçüncü taraflara satılmaz.</li>
+          <li>Mivno reklam ağı içermez ve uygulamalar veya web siteleri arasında kullanıcı takibi (<strong>Tracking</strong>) yapmaz.</li>
+          <li>Mivno tarafından veri paylaşılan tüm üçüncü taraflar — özellikle <strong>Google LLC (Google Gemini API)</strong> ve <strong>RevenueCat, Inc.</strong> — bu Gizlilik Politikasında belirtilen standartlarla ve Apple App Store yönergeleriyle <strong>aynı veya eşdeğer düzeyde veri koruması (same or equal protection)</strong> sağlar.</li>
+          <li>Verileriniz kişisel kimliğinizle (ad, e-posta vb.) eşleştirilmez (<em>Not Linked to You</em>), satılmaz ve yapay zekâ reklam hedeflemesi için kullanılmaz.</li>
         </ul>
 
         <h3>1.3 Verilerinizi Yönetme ve Silme</h3>
         <ul>
-          <li>Uygulama içinden dilediğiniz kaydı düzenleyebilir, silebilir veya JSON/Metin olarak dışa aktarabilirsiniz.</li>
+          <li>Uygulama içinden dilediğiniz kaydı düzenleyebilir, silebilir, JSON yedeği olarak dışa aktarabilir veya yapay zekâ veri paylaşım iznini kapatabilirsiniz.</li>
           <li>Uygulamayı cihazınızdan kaldırdığınızda cihaz içi yerel veritabanı silinir.</li>
           <li>Gizlilikle ilgili sorularınız ve talepleriniz için <a href="mailto:mstfsdkgl@icloud.com">mstfsdkgl@icloud.com</a> adresinden bize ulaşabilirsiniz.</li>
         </ul>
@@ -68,27 +71,30 @@
       <article id="en" class="card" lang="en">
         <h2>2. English Privacy Policy</h2>
         <p>
-          This Privacy Policy explains how <strong>Mivno</strong> (developed by Mustafa Sadıkoğlu for iOS, watchOS, Android, and Wear OS) handles your information.
+          This Privacy Policy explains what data <strong>Mivno</strong> (developed by Mustafa Sadıkoğlu for iOS, watchOS, Android, and Wear OS) collects, how it collects that data, all uses of that data, and the third parties with whom data is shared.
         </p>
 
-        <h3>2.1 Information We Process</h3>
+        <h3>2.1 Data Collected, Collection Methods, and All Uses</h3>
         <ul>
-          <li><strong>On-Device Local Storage:</strong> Your notes, tasks, shopping lists, calendar reminders, and expense/income entries are stored locally on your device.</li>
-          <li><strong>Speech Recognition:</strong> Spoken input is transcribed into text using your device platform's speech recognition framework (Apple <code>SFSpeechRecognizer</code> / Android <code>SpeechRecognizer</code>).</li>
-          <li><strong>User Content (AI Processing):</strong> Transcribed text and memory queries are sent through the secured Mivno Proxy to the Google Gemini API solely to structure your entries and answer your questions.</li>
-          <li><strong>Device Identifier:</strong> An app-scoped anonymous device identifier (such as an <code>ios-...</code> identifier derived from Apple's <code>identifierForVendor</code>) is used strictly for daily free quota management and subscription entitlement verification.</li>
-          <li><strong>Purchase History:</strong> <strong>Mivno Pro</strong> subscriptions are processed via Apple App Store / Google Play and verified via RevenueCat. Mivno never receives or stores your payment card details.</li>
+          <li><strong>On-Device Local Storage:</strong> Notes, tasks, shopping lists, calendar reminders, and expense/income entries you create by voice or keyboard are stored locally in the SQLite database on your device.</li>
+          <li><strong>Speech Recognition:</strong> Spoken input is transcribed into text using your device platform's speech recognition framework (Apple <code>SFSpeechRecognizer</code> / Android <code>SpeechRecognizer</code>). Raw audio recordings are not sent to Mivno servers or to the Google Gemini API.</li>
+          <li><strong>User Content (Third-Party AI Processing — Google Gemini API):</strong> Only after you grant explicit in-app permission, your transcribed voice text or typed input, up to 15 recent or matching local memory items for context, and your current date, time, and timezone are transmitted through Mivno's encrypted proxy server to <strong>Google LLC (Google Gemini API)</strong>. This data is used solely to structure your reminders/notes/expenses and synthesize answers to your memory queries.</li>
+          <li><strong>Explicit Consent &amp; Controls:</strong> Mivno discloses what data is sent and identifies Google LLC (Google Gemini API) in an explicit permission prompt before sending any user data. No user content is sent to any third-party AI service unless you tap <em>Allow &amp; Continue</em>. You may review or withdraw this permission at any time in <em>Memory Stream → Menu → AI &amp; Privacy</em>.</li>
+          <li><strong>Device Identifier:</strong> An app-scoped anonymous device identifier (such as an <code>ios-...</code> identifier derived from Apple's <code>identifierForVendor</code>) is generated locally and used strictly to manage the daily free usage quota and verify subscription entitlement.</li>
+          <li><strong>Purchase History:</strong> <strong>Mivno Pro</strong> auto-renewable subscriptions are processed via Apple App Store / Google Play and verified through <strong>RevenueCat, Inc.</strong> strictly to unlock Pro entitlements. Mivno never receives or stores payment card details.</li>
+          <li><strong>Location Data (Optional On-Device Saved Places):</strong> If you choose to save a location (such as Home or Market) for proximity reminders, your device coordinates are stored strictly in your local on-device database to register local geofence notifications and are never transmitted to any server or third party.</li>
         </ul>
 
-        <h3>2.2 No Tracking &amp; No Data Selling</h3>
+        <h3>2.2 Third-Party Data Sharing &amp; Equal Protection Confirmation</h3>
         <ul>
-          <li>Mivno contains no third-party ad SDKs and does not track you across apps or websites.</li>
-          <li>Processed data is not linked to your personal identity and is never sold to third parties.</li>
+          <li>Mivno contains no third-party advertising SDKs and does not track users across apps or websites.</li>
+          <li>Every third party with whom Mivno shares data — specifically <strong>Google LLC (Google Gemini API)</strong> for AI request processing and <strong>RevenueCat, Inc.</strong> for subscription entitlement verification — provides <strong>the same or equal protection</strong> of user data as stated in this Privacy Policy and required under Apple's App Store Review Guidelines.</li>
+          <li>Processed data is not linked to your personal identity (such as your name or email address), is never sold to third parties, and is never used for targeted advertising.</li>
         </ul>
 
         <h3>2.3 Your Controls &amp; Contact</h3>
         <ul>
-          <li>You can edit, delete, or export your records anytime inside Mivno. Uninstalling the app removes the local database from your device.</li>
+          <li>You can edit, delete, or export your records (JSON/CSV/Text) anytime inside Mivno, and toggle AI data permission off in <em>AI &amp; Privacy</em>. Uninstalling the app removes the local database from your device.</li>
           <li>For privacy inquiries or deletion requests, contact <a href="mailto:mstfsdkgl@icloud.com">mstfsdkgl@icloud.com</a>.</li>
         </ul>
       </article>
